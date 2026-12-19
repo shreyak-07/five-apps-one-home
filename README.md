@@ -1,16 +1,17 @@
-# React + Vite
+# Five Apps, One Home
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A unified React + Vite workspace prototype built with a shared design system across five apps (`Projects`, `Clients`, `Finance`, `Hiring`, `Sales`).
 
-Currently, two official plugins are available:
+## Live Demo
+- **Vercel:** <https://five-apps-one-home.vercel.app>
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Key Features
+- **Design System (`/design-system`):** Shared tokens (colors, type scale, spacing) and 8 core reusable components (`Button`, `Input`, `Card`, `StatusTag`, `TableRow`, `Tabs`, `Alert`, `EmptyState`).
+- **Role-Based Navigation:** Toggle between `Admin` (all 5 apps) and `Editor` (narrowed to `Projects` & `Clients`, including Home triage filtering).
+- **Home (Today):** Cross-app attention list with clear `Waiting on Client` vs `Waiting on Us` badges, filter tabs, and search.
+- **Before Client Call:** Pins the client's latest quote and channel metadata above the fold alongside open projects, invoices, deals, and hiring items.
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Run Locally
+```bash
+npm install
+npm run dev
