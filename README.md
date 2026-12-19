@@ -3,7 +3,7 @@
 A unified React + Vite workspace prototype built with a shared design system across five apps (`Projects`, `Clients`, `Finance`, `Hiring`, `Sales`).
 
 ## Live Demo
-- **Vercel:** <https://five-apps-one-home.vercel.app>
+- **Vercel:** https://five-apps-one-home.vercel.app
 
 ## Key Features
 - **Design System (`/design-system`):** Shared tokens (colors, type scale, spacing) and 8 core reusable components (`Button`, `Input`, `Card`, `StatusTag`, `TableRow`, `Tabs`, `Alert`, `EmptyState`).
@@ -15,3 +15,8 @@ A unified React + Vite workspace prototype built with a shared design system acr
 ```bash
 npm install
 npm run dev
+
+## Submission Links
+- **Repository:** https://github.com/shreyak-07/five-apps-one-home
+- **Live Demo:** https://five-apps-one-home.vercel.app
+
